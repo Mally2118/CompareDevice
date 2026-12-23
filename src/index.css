@@ -1,0 +1,85 @@
+﻿@import 'tailwindcss';
+:root {
+  font-family: 'Segoe UI', Inter, system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  font-synthesis: none;
+  font-variant-numeric: tabular-nums;
+  --bg: #f4f6f7;
+  --surface: #fff;
+  --quiet: #eef3f3;
+  --border: #e1e6e8;
+  --ink: #17232a;
+  --secondary: #42535b;
+  --muted: #5e7079;
+  --accent: #007568;
+  --accent-bg: #e4f3ef;
+  --bad: #a73d46;
+  --good: #08754b;
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #121719;
+  --surface: #1a2225;
+  --quiet: #232d30;
+  --border: #303d41;
+  --ink: #ecf3f5;
+  --secondary: #c0cdd0;
+  --muted: #a1b3b9;
+  --accent: #6ed7c5;
+  --accent-bg: #203d39;
+  --bad: #f79caa;
+  --good: #8bdcaa;
+}
+body {
+  margin: 0;
+  min-width: 320px;
+  font-size: 14px;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+h1,
+h2,
+h3,
+b,
+strong {
+  font-weight: 600;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+button,
+input,
+select {
+  font: inherit;
+}
+button,
+select {
+  cursor: pointer;
+}
+button:disabled {
+  cursor: default;
+}
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+svg {
+  width: 18px;
+  height: 18px;
+  stroke-width: 1.5;
+  flex: none;
+}
+input[type='checkbox'],
+input[type='range'] {
+  accent-color: var(--accent);
+}
+p {
+  color: var(--muted);
+  line-height: 1.55;
+}
